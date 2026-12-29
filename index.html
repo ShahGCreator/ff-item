@@ -3,53 +3,429 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FF Item Library</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-  <!-- Meta SEO -->
-  <meta name="description" content="FF Item Library - Complete Free Fire item explorer. Skins, bundles, emotes, characters, pets, and more. Fast & responsive.">
-  <meta name="keywords" content="Free Fire, FF Items, Skins, Bundles, Emotes, Characters, Pets, Cosmetics, Web App, Item Database">
+  <!-- Primary Meta Tags -->
+  <title>FF Item Library - Free Fire Items, Skins, Bundles & More</title>
+  <meta name="title" content="FF Item Library - Free Fire Items, Skins, Bundles & More">
+  <meta name="description" content="FF Item Library - Complete Free Fire item explorer. Browse skins, bundles, emotes, characters, pets, weapons, and more. Fast, responsive & free.">
+  <meta name="keywords" content="Free Fire, FF Items, Free Fire Skins, FF Bundles, FF Emotes, FF Characters, FF Pets, FF Weapons, Free Fire Item Database, FF Item Library">
+  <meta name="author" content="FF Item Library">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f0c29">
+  <meta name="language" content="English">
+
+  <!-- Canonical & Redirect -->
+  <link rel="canonical" href="https://ff-item.netlify.app/">
+  <meta http-equiv="refresh" content="3; url=https://ff-item.netlify.app/">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="https://ff-item.netlify.app/Items/x.svg">
+  <link rel="apple-touch-icon" href="https://ff-item.netlify.app/Items/x.svg">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ff-item.netlify.app/">
+  <meta property="og:title" content="FF Item Library - Free Fire Items, Skins, Bundles & More">
+  <meta property="og:description" content="Complete Free Fire item explorer. Skins, bundles, emotes, characters, pets, weapons & more.">
+  <meta property="og:image" content="https://ff-item.netlify.app/Items/x.svg">
+  <meta property="og:site_name" content="FF Item Library">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://ff-item.netlify.app/">
+  <meta name="twitter:title" content="FF Item Library - Free Fire Items, Skins, Bundles & More">
+  <meta name="twitter:description" content="Complete Free Fire item explorer. Skins, bundles, emotes, characters, pets, weapons & more.">
+  <meta name="twitter:image" content="https://ff-item.netlify.app/Items/x.svg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "FF Item Library",
+    "url": "https://ff-item.netlify.app/",
+    "description": "Complete Free Fire item explorer with skins, bundles, emotes, characters, pets & weapons.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://ff-item.netlify.app/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Styles -->
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
-    body, html { height: 100%; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #ff416c, #ff4b2b); color: #fff; text-align: center; }
-    .container { animation: fadeIn 2s ease-in-out; }
-    h1 { font-size: 3rem; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); }
-    p { font-size: 1.2rem; margin-bottom: 30px; }
-    .button { padding: 15px 40px; background: #fff; color: #ff4b2b; font-weight: bold; border-radius: 50px; text-decoration: none; font-size: 1.1rem; transition: 0.3s; }
-    .button:hover { background: #ff416c; color: #fff; transform: scale(1.05); }
-    .countdown { margin-top: 15px; font-size: 1rem; color: #fffcc0; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(-20px);} to { opacity: 1; transform: translateY(0); } }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* ===== Animated Gradient Background ===== */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: #0f0c29;
+      background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #ff416c, #ff4b2b);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+
+    @keyframes gradientShift {
+      0%   { background-position: 0% 50%; }
+      50%  { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* ===== Floating Glow Orbs ===== */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.55;
+      pointer-events: none;
+      will-change: transform;
+    }
+    .orb-1 {
+      width: 380px; height: 380px;
+      background: #ff4b2b;
+      top: -120px; left: -120px;
+      animation: float1 12s ease-in-out infinite;
+    }
+    .orb-2 {
+      width: 420px; height: 420px;
+      background: #7b2ff7;
+      bottom: -150px; right: -140px;
+      animation: float2 14s ease-in-out infinite;
+    }
+    .orb-3 {
+      width: 300px; height: 300px;
+      background: #00d4ff;
+      top: 40%; right: 15%;
+      opacity: 0.35;
+      animation: float3 16s ease-in-out infinite;
+    }
+    .orb-4 {
+      width: 260px; height: 260px;
+      background: #ff416c;
+      bottom: 20%; left: 12%;
+      opacity: 0.4;
+      animation: float1 13s ease-in-out infinite reverse;
+    }
+
+    @keyframes float1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50%      { transform: translate(60px, 80px) scale(1.1); }
+    }
+    @keyframes float2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50%      { transform: translate(-70px, -60px) scale(1.15); }
+    }
+    @keyframes float3 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50%      { transform: translate(-50px, 60px) scale(0.9); }
+    }
+
+    /* ===== Glass Card ===== */
+    .glass-card {
+      position: relative;
+      z-index: 10;
+      max-width: 540px;
+      width: 100%;
+      padding: 48px 40px;
+      border-radius: 28px;
+
+      /* Glassmorphism core */
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+
+      /* Depth */
+      box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.37),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+
+      animation: cardPop 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      opacity: 0;
+      transform: translateY(30px) scale(0.96);
+    }
+
+    /* Subtle light sheen on top edge */
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 28px;
+      padding: 1px;
+      background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.5) 0%,
+        rgba(255,255,255,0.05) 40%,
+        rgba(255,255,255,0) 60%,
+        rgba(255,255,255,0.15) 100%
+      );
+      -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    @keyframes cardPop {
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ===== Badge / Pill ===== */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      margin-bottom: 22px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: #fff;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22ff88;
+      box-shadow: 0 0 10px #22ff88, 0 0 20px #22ff88;
+      animation: pulse 1.6s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: 0.5; transform: scale(0.85); }
+    }
+
+    /* ===== Heading ===== */
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #ffffff 0%, #ffd1c1 55%, #ff8a6b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 4px 24px rgba(255, 75, 43, 0.25);
+    }
+
+    p.subtitle {
+      font-size: 1.02rem;
+      font-weight: 400;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.82);
+      margin-bottom: 30px;
+    }
+
+    /* ===== Glass Button ===== */
+    .button {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 42px;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(135deg, rgba(255, 75, 43, 0.95), rgba(255, 65, 108, 0.95));
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow:
+        0 8px 24px rgba(255, 65, 108, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+      overflow: hidden;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.3s ease,
+                  filter 0.3s ease;
+      isolation: isolate;
+    }
+
+    /* Shine sweep animation */
+    .button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.45),
+        transparent
+      );
+      transform: skewX(-20deg);
+      animation: shine 3s ease-in-out infinite;
+      z-index: -1;
+    }
+    @keyframes shine {
+      0%, 60% { left: -60%; }
+      100%    { left: 130%; }
+    }
+
+    .button:hover {
+      transform: translateY(-3px) scale(1.04);
+      filter: brightness(1.08);
+      box-shadow:
+        0 14px 36px rgba(255, 65, 108, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+    .button:active {
+      transform: translateY(-1px) scale(1.01);
+    }
+
+    .button .arrow {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+    .button:hover .arrow {
+      transform: translateX(5px);
+    }
+
+    /* ===== Countdown / Progress ===== */
+    .progress-wrap {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-text {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.75);
+      letter-spacing: 0.3px;
+    }
+    .progress-text span {
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .progress-bar {
+      width: 100%;
+      max-width: 280px;
+      height: 4px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.15);
+      overflow: hidden;
+      position: relative;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      border-radius: 50px;
+      background: linear-gradient(90deg, #ff4b2b, #ff416c, #ffb347);
+      box-shadow: 0 0 12px rgba(255, 75, 43, 0.8);
+      transform-origin: left center;
+      animation: progressShrink 3s linear forwards;
+    }
+    @keyframes progressShrink {
+      from { transform: scaleX(1); }
+      to   { transform: scaleX(0); }
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 560px) {
+      .glass-card { padding: 36px 24px; border-radius: 24px; }
+      h1 { font-size: 1.85rem; }
+      p.subtitle { font-size: 0.95rem; margin-bottom: 24px; }
+      .button { padding: 13px 32px; font-size: 0.95rem; width: 100%; justify-content: center; }
+      .orb-1, .orb-2 { width: 260px; height: 260px; }
+      .orb-3, .orb-4 { width: 200px; height: 200px; }
+    }
+
+    /* ===== Reduce motion ===== */
+    @media (prefers-reduced-motion: reduce) {
+      body { animation: none; }
+      .orb, .button::before, .badge-dot { animation: none; }
+      .glass-card { animation: none; opacity: 1; transform: none; }
+    }
   </style>
-
 </head>
-<body>
-  <div class="container">
-    <h1>Welcome to FF Item Library</h1>
-    <p>Redirecting you to the complete Free Fire item explorer...</p>
-    <a href="https://ff-item.netlify.app/" class="button">Go Now</a>
-    <div class="countdown">Redirecting in <span id="timer">5</span> seconds</div>
-  </div>
 
-  <!-- Countdown & Redirect Script -->
+<body>
+  <!-- Floating background orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="orb orb-4"></div>
+
+  <!-- Glass Card -->
+  <main class="glass-card">
+    <div class="badge">
+      <span class="badge-dot"></span>
+      Redirecting
+    </div>
+
+    <h1>FF Item Library</h1>
+    <p class="subtitle">
+      Your complete Free Fire item explorer is loading — skins, bundles, emotes, characters, pets &amp; more.
+    </p>
+
+    <a href="https://ff-item.netlify.app/" class="button" rel="noopener">
+      Go Now <span class="arrow">→</span>
+    </a>
+
+    <div class="progress-wrap">
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+      <div class="progress-text">
+        Redirecting in <span id="timer">3</span> seconds
+      </div>
+    </div>
+  </main>
+
+  <!-- Redirect Script -->
   <script>
-    let seconds = 5;
+    let seconds = 3;
     const timerEl = document.getElementById('timer');
+    const target = "https://ff-item.netlify.app/";
 
     const countdown = setInterval(() => {
       seconds--;
-      timerEl.textContent = seconds;
-      if(seconds <= 0) {
+      if (timerEl) timerEl.textContent = seconds;
+      if (seconds <= 0) {
         clearInterval(countdown);
-        window.location.href = "https://ff-item.netlify.app/";
+        window.location.replace(target);
       }
     }, 1000);
   </script>
+
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://ff-item.netlify.app/">
+  </noscript>
 </body>
 </html>
