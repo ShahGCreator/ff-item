@@ -1,130 +1,173 @@
-# 🚀 FF Item Library
+<div align="center">
+  
+# Free Fire Items Library
 
-[![Website](https://img.shields.io/badge/Website-ff--item.netlify.app-blue)](https://ff-item.netlify.app)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-green)]()
-[![License](https://img.shields.io/badge/License-MIT-lightgrey)]()
+**A fast, searchable catalogue of 35,000+ Free Fire items**  
+Built for mobile & desktop • Updated regularly • Free forever
 
----
+<br>
 
-# 💽 Free Fire Items Database & Explorer
+[![Explore Library](https://img.shields.io/badge/Explore%20Library-Visit%20Website-5865F2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ff-item.netlify.app/)
+[![Android APK](https://img.shields.io/badge/Download%20App-Android%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
+<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
 
-Welcome to **FF Item Library** — a powerful, fast, and user‑friendly **Free Fire item search and explorer tool** designed for players, collectors, and Free Fire enthusiasts. 🔥  
-This web app enables you to **search, filter, preview, and explore** Free Fire items with ease. Whether it’s weapon skins, characters, emotes, backpacks, bundles, pets or other in‑game cosmetics — find them all in one place!
+<br>
 
----
+![Items](https://img.shields.io/badge/Items-35%2C000%2B-FF4655?style=flat-square&logo=firebase&logoColor=white)
+![Categories](https://img.shields.io/badge/Categories-50%2B-2EA44F?style=flat-square&logo=files&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Android%20APK-2EA44F?style=flat-square&logo=android&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-Installable-5865F2?style=flat-square&logo=pwa&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-3fb950?style=flat-square&logo=statuspage&logoColor=white)<br>
 
-## 🌐 Live Demo
+<img src="https://ff-item.netlify.app/Items/banner.png" width="100%" alt="Free Fire Items Library Banner">
 
-👉 [ff-item.netlify.app](https://ff-item.netlify.app)  
-Live site hosted with fast performance and responsive design, accessible on desktop and mobile devices.
-
----
-
-## 🎯 Features
-
-- 🔍 **Smart Search:** Search by name, category, or rarity  
-- 📊 **Categorized Items:** Weapons, Bundles, Characters, Pets, Emotes, Loot crates, Cosmetic items  
-- ⚡ **Fast Loading:** Static site hosted
-- 📱 **Responsive Design:** Works on desktop, tablet, and mobile  
-- 📝 **Item Details:** View item ID, description, and copy data easily  
-- 🔗 **Backlink Ready:** SEO-friendly structure
+</div>
 
 ---
 
-## 🎯 What FF Item Library Offers
+## Overview
 
-FF Item Library is a **search‑centric item database** that allows Free Fire fans to:
+**Free Fire Items Library** is a modern, lightning-fast web app that helps players, content creators, and collectors find any Free Fire item in seconds.
 
-### 🔍 Seamless Search  
-- Instantly search items by name or keywords  
-- Filter results by item type, rarity, and game update tag  
-- Dynamic results as you type — no reload needed
+Search by name or Item ID, filter by type, rarity or game update, view detailed cards, export images, and share direct links — all in a clean, mobile-first interface.
 
-### 📊 Smart Categories  
-Browse and filter thousands of items such as:  
-- Weapon Skins  
-- Bundles & Clothes  
-- Characters & Pets  
-- Emotes & Animations  
-- Loot Crates & Tokens  
-- Parachutes, Skyboards, Gloo Walls, Banners & more
-
-### 📋 Item Details Preview  
-Click any item to view:  
-- Item Name  
-- Icon & Visual Preview  
-- Item ID  
-- Description (if available)  
-- Ability to copy data for use in other tools or guides
-
-### ⚙️ Customizable Experience  
-Features include:  
-✔ Sorting by category & rarity  
-✔ Quick copy of item IDs  
-✔ Responsive layout for every screen size
+> Live Website → [https://ff-item.netlify.app](https://ff-item.netlify.app)
 
 ---
 
-## 💡 Why This Tool is Useful
+## Features
 
-Free Fire has thousands of in‑game items that players collect, trade, or discuss:  
-- Weapon skins with rarity tiers like Mythic, Epic, Rare, etc.  
-- Character outfits and bundles  
-- Emotes, banners, avatars, and cosmetic items
-
-FF Item Library provides a **central searchable reference** to easily find item info outside the game — especially useful for content creators, database builders, fan communities, and modders alike.
-
----
-
-## 🌍 Built With
-
-This site uses modern web standards for best speed and compatibility:
-- HTML5 / CSS3 / JavaScript  
-- Responsive design for mobile & desktop use
-- Fast static hosting
-
-No backend or database required — it’s a static web app that loads data efficiently and instantly.
+- **Instant Search** — Search by item name, Item ID, icon name or description
+- **Powerful Filters** — Filter by game update (OB), item type and rarity
+- **Rich Item Details** — Image, name, Item ID, icon ID and full description
+- **Image Export** — Download the details card as a clean PNG
+- **One-Click Sharing** — Share item info + direct link
+- **Developer Mode** — Tap any card to instantly copy the Item ID
+- **Installable** — Use as a Progressive Web App (PWA) or Android APK
+- **Fully Responsive** — Perfect experience on phone, tablet and desktop
 
 ---
 
-## 📁 Why Fork or Clone This Repo
+## Catalogue
 
-You can use this project as a starter or reference:
-- Add new item categories or update API
-- Improve UI/UX
-- Add detailed item descriptions
-- Integrate video previews or interactive guides
+| Category              | Includes                                      |
+|-----------------------|-----------------------------------------------|
+| **Outfits**           | Bundles, Tops, Bottoms, Shoes, Heads, Masks, Facepaint |
+| **Weapons**           | Weapon skins, Fist skins, Grenade skins, Gloo Walls, Crates |
+| **Animations**        | Emotes, Arrival animations, Final shots, Finishing moves |
+| **Vehicles & Gear**   | Vehicle skins, Parachutes, Skyboards, Skywings, Bag skins |
+| **Profile**           | Avatars, Banners, Titles, Pins, Battle cards, Frames |
+| **Characters & Pets** | Characters, Pets, Pet skins, Pet skills, Pet emotes |
 
-GitHub hosting enables easy collaboration with the Free Fire community.
+**Rarity levels:**
 
----
+Items are organized across all official Free Fire rarity levels:
 
-## 📣 Credits & Attribution
-
-This project is made for the Free Fire community — all item catalog data comes from public resources. Not affiliated with **Garena** or official Free Fire studios. All Free Fire trademarks belong to their respective owners.
-
----
-
-## 🙌 Get Involved
-
-Suggestions, improvements, or translations are welcome — send a pull request or open an issue!  
-Let’s make item browsing easier and faster for players everywhere 💥
+`Common` • `Uncommon` • `Rare` • `Epic` • `Epic++` • `Mythic` • `Mythic++` • `Artifact`
 
 ---
 
-## 📦 Packages & Dependencies
+## Direct Links
 
-- JavaScript (ES6)  
-- HTML5 / CSS3  
-- Optional: JSON files for static item data  
-- Static hosting via **GitHub**
+Open any item instantly with a direct link:
+
+```
+https://ff-item.netlify.app/?x=ITEM_ID
+```
+
+Example:
+```
+https://ff-item.netlify.app/?x=907092607
+```
+
+You can also share filtered views by copying the current URL from the **Share Page** option.
 
 ---
 
-## 🚀 Deployment
+## Developer Mode
 
-This project is deployed as a **static web app** on GitHub:
+Building a bot, website or tool? Developer Mode makes grabbing IDs effortless:
 
-```text
-Live Site: https://ff-item.netlify.app
-Auto Deploy: Enabled (GitHub builds)
+1. Open **Settings** (⚙️) on the website or app.
+2. Enable **Developer Mode**.
+3. **Tap any item card** — its ID is copied to your clipboard instantly.
+
+## Installation
+
+### Android APK
+1. Download `ff-items.apk` from the [latest release](../../releases/latest)
+2. Open the file and allow installation from unknown sources if prompted
+3. Install and launch **FF Items**
+
+### Web App (PWA)
+1. Open [https://ff-item.netlify.app](https://ff-item.netlify.app) in Chrome / Edge / Safari
+2. Tap the browser menu → **Install app** or **Add to Home Screen**
+3. Launch it like a native app
+
+---
+
+## Tech Stack
+
+- Pure **HTML5 + CSS3 + Vanilla JavaScript**
+- Static site (extremely fast loading)
+- Hosted on **Netlify**
+- Progressive Web App ready
+- No backend / no login required
+
+---
+
+## LICENSE
+
+This project's source code is licensed under the [MIT License](LICENSE).
+
+© 2023–2027 **Shah G Creator**. All rights reserved.
+Game assets, item names and artwork © Garena and their respective owners.
+
+This project is a **fan-made, non-commercial** project. See the [Disclaimer](#-disclaimer) below for details.
+
+---
+
+## Disclaimer
+
+This is an **unofficial fan project** and is **not affiliated with, endorsed by, or connected to Garena** in any way.
+
+Free Fire, its item names, artwork, and all related trademarks belong to their respective owners.
+
+---
+
+## Contributing & Feedback
+
+Found a bug, wrong item data, or have a feature idea?
+
+- **Bugs & data fixes** — open an [issue](../../issues) with the item ID and a short description.
+- **Feature requests** — open an issue or reach out on [Telegram](https://t.me/ShahGCreator).
+- **Like the project?** — Star (⭐) this repository and share it with other players and creators!
+
+---
+
+## Creator
+
+<div align="center">
+
+### Shah G Creator
+
+Developed and maintained with ❤️ by **Shah G Creator**
+
+<br>
+
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0033?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ShahGCreator)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ShahGCreator)
+[![Facebook](https://img.shields.io/badge/Facebook-Follow-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/@ShahGCreator)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ShahGCreator)
+
+</div>
+
+---
+
+<div align="center">
+
+**© 2023-27 Shah G Creator**
+
+Made for the Free Fire community
+
+</div>
